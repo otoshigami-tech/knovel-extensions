@@ -21,9 +21,13 @@
     },
     "genres": {
       "type": "Picker",
-      "label": "Genre",
+      "label": "Genre (replaces Novel Listing)",
       "value": "",
       "options": [
+        {
+          "label": "Any",
+          "value": ""
+        },
         {
           "label": "Shounen",
           "value": "genre/Shounen"

@@ -40,7 +40,8 @@
     "options": {
       "latestPage": "latest-release-novel",
       "searchPage": "search",
-      "chapterListing": "ajax-chapter-option"
+      "chapterListing": "ajax-chapter-option",
+      "versionIncrements": 1
     }
   },
   {
@@ -66,7 +67,8 @@
       "latestPage": "latest-release-novel",
       "searchPage": "search",
       "chapterListing": "ajax-chapter-option",
-      "listClass": "fwn-archive-main"
+      "listClass": "fwn-archive-main",
+      "versionIncrements": 1
     }
   },
   {

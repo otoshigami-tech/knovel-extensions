@@ -21,152 +21,232 @@
     },
     "genres": {
       "type": "Picker",
-      "label": "Genre",
+      "label": "Genre (replaces Novel Listing)",
       "value": "",
       "options": [
         {
-          "label": "Shounen",
-          "value": "genre/Shounen"
-        },
-        {
-          "label": "Harem",
-          "value": "genre/Harem"
-        },
-        {
-          "label": "Comedy",
-          "value": "genre/Comedy"
-        },
-        {
-          "label": "Martial Arts",
-          "value": "genre/Martial+Arts"
-        },
-        {
-          "label": "School Life",
-          "value": "genre/School+Life"
-        },
-        {
-          "label": "Mystery",
-          "value": "genre/Mystery"
-        },
-        {
-          "label": "Shoujo",
-          "value": "genre/Shoujo"
-        },
-        {
-          "label": "Romance",
-          "value": "genre/Romance"
-        },
-        {
-          "label": "Sci-fi",
-          "value": "genre/Sci-fi"
-        },
-        {
-          "label": "Gender Bender",
-          "value": "genre/Gender+Bender"
-        },
-        {
-          "label": "Mature",
-          "value": "genre/Mature"
-        },
-        {
-          "label": "Fantasy",
-          "value": "genre/Fantasy"
-        },
-        {
-          "label": "Horror",
-          "value": "genre/Horror"
-        },
-        {
-          "label": "Drama",
-          "value": "genre/Drama"
-        },
-        {
-          "label": "Tragedy",
-          "value": "genre/Tragedy"
-        },
-        {
-          "label": "Supernatural",
-          "value": "genre/Supernatural"
-        },
-        {
-          "label": "Ecchi",
-          "value": "genre/Ecchi"
-        },
-        {
-          "label": "Xuanhuan",
-          "value": "genre/Xuanhuan"
-        },
-        {
-          "label": "Adventure",
-          "value": "genre/Adventure"
+          "label": "Any",
+          "value": ""
         },
         {
           "label": "Action",
           "value": "genre/Action"
         },
         {
-          "label": "Psychological",
-          "value": "genre/Psychological"
+          "label": "Adult",
+          "value": "genre/Adult"
         },
         {
-          "label": "Xianxia",
-          "value": "genre/Xianxia"
+          "label": "Adventure",
+          "value": "genre/Adventure"
         },
         {
-          "label": "Wuxia",
-          "value": "genre/Wuxia"
+          "label": "Comedy",
+          "value": "genre/Comedy"
+        },
+        {
+          "label": "Drama",
+          "value": "genre/Drama"
+        },
+        {
+          "label": "Eastern",
+          "value": "genre/Eastern"
+        },
+        {
+          "label": "Ecchi",
+          "value": "genre/Ecchi"
+        },
+        {
+          "label": "Fan-fiction",
+          "value": "genre/Fan-fiction"
+        },
+        {
+          "label": "Fantasy",
+          "value": "genre/Fantasy"
+        },
+        {
+          "label": "Game",
+          "value": "genre/Game"
+        },
+        {
+          "label": "Gender Bender",
+          "value": "genre/Gender+Bender"
+        },
+        {
+          "label": "General",
+          "value": "genre/General"
+        },
+        {
+          "label": "Harem",
+          "value": "genre/Harem"
+        },
+        {
+          "label": "Hentai",
+          "value": "genre/Hentai"
         },
         {
           "label": "Historical",
           "value": "genre/Historical"
         },
         {
-          "label": "Slice of Life",
-          "value": "genre/Slice+of+Life"
+          "label": "Horror",
+          "value": "genre/Horror"
         },
         {
-          "label": "Seinen",
-          "value": "genre/Seinen"
-        },
-        {
-          "label": "Lolicon",
-          "value": "genre/Lolicon"
-        },
-        {
-          "label": "Adult",
-          "value": "genre/Adult"
+          "label": "Isekai",
+          "value": "genre/Isekai"
         },
         {
           "label": "Josei",
           "value": "genre/Josei"
         },
         {
-          "label": "Sports",
-          "value": "genre/Sports"
+          "label": "LGBT+",
+          "value": "genre/LGBT%2B"
         },
         {
-          "label": "Smut",
-          "value": "genre/Smut"
+          "label": "Magic",
+          "value": "genre/Magic"
         },
         {
-          "label": "Mecha",
-          "value": "genre/Mecha"
-        },
-        {
-          "label": "Yaoi",
-          "value": "genre/Yaoi"
-        },
-        {
-          "label": "Shounen Ai",
-          "value": "genre/Shounen+Ai"
+          "label": "Magical",
+          "value": "genre/Magical"
         },
         {
           "label": "Magical Realism",
           "value": "genre/Magical+Realism"
         },
         {
-          "label": "Video Games",
-          "value": "genre/Video+Games"
+          "label": "Manhua",
+          "value": "genre/Manhua"
+        },
+        {
+          "label": "Martial",
+          "value": "genre/Martial"
+        },
+        {
+          "label": "Martial Arts",
+          "value": "genre/Martial+Arts"
+        },
+        {
+          "label": "Mature",
+          "value": "genre/Mature"
+        },
+        {
+          "label": "Mecha",
+          "value": "genre/Mecha"
+        },
+        {
+          "label": "Military",
+          "value": "genre/Military"
+        },
+        {
+          "label": "Mystery",
+          "value": "genre/Mystery"
+        },
+        {
+          "label": "Other",
+          "value": "genre/Other"
+        },
+        {
+          "label": "Psychological",
+          "value": "genre/Psychological"
+        },
+        {
+          "label": "Reincarnation",
+          "value": "genre/Reincarnation"
+        },
+        {
+          "label": "Romance",
+          "value": "genre/Romance"
+        },
+        {
+          "label": "School",
+          "value": "genre/School"
+        },
+        {
+          "label": "School Life",
+          "value": "genre/School+Life"
+        },
+        {
+          "label": "Sci-fi",
+          "value": "genre/Sci-fi"
+        },
+        {
+          "label": "Seinen",
+          "value": "genre/Seinen"
+        },
+        {
+          "label": "Shoujo",
+          "value": "genre/Shoujo"
+        },
+        {
+          "label": "Shounen",
+          "value": "genre/Shounen"
+        },
+        {
+          "label": "Shounen Ai",
+          "value": "genre/Shounen+Ai"
+        },
+        {
+          "label": "Slice of Life",
+          "value": "genre/Slice+of+Life"
+        },
+        {
+          "label": "Smut",
+          "value": "genre/Smut"
+        },
+        {
+          "label": "Sports",
+          "value": "genre/Sports"
+        },
+        {
+          "label": "Supernatural",
+          "value": "genre/Supernatural"
+        },
+        {
+          "label": "System",
+          "value": "genre/System"
+        },
+        {
+          "label": "Traged",
+          "value": "genre/Traged"
+        },
+        {
+          "label": "Tragedy",
+          "value": "genre/Tragedy"
+        },
+        {
+          "label": "Urban",
+          "value": "genre/Urban"
+        },
+        {
+          "label": "Video games",
+          "value": "genre/Video+games"
+        },
+        {
+          "label": "War",
+          "value": "genre/War"
+        },
+        {
+          "label": "Wuxia",
+          "value": "genre/Wuxia"
+        },
+        {
+          "label": "Xianxia",
+          "value": "genre/Xianxia"
+        },
+        {
+          "label": "Xuanhuan",
+          "value": "genre/Xuanhuan"
+        },
+        {
+          "label": "Yaoi",
+          "value": "genre/Yaoi"
+        },
+        {
+          "label": "Yuri",
+          "value": "genre/Yuri"
         }
       ]
     }
