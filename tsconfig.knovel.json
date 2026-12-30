@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.production.json",
+  "compilerOptions": { "rootDir": "./plugins" },
+  "include": [],
+  "files": [
+    "plugins/english/AllNovelFull[readnovelfull].ts",
+    "plugins/english/NovelFull[readnovelfull].ts",
+    "plugins/english/NovelNice[madara].ts",
+    "plugins/english/NovelPhoenix[novelfire].ts"
+  ]
+}
